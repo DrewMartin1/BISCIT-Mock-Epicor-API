@@ -1,0 +1,6 @@
+@MockEpicorApi_HostAddress = http://localhost:5188
+
+GET {{MockEpicorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

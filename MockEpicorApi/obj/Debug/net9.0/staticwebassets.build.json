@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "CF5LpZDQF58yIAIS4I8jMjc/Kl+0Oo7WDZDPFopOlz0=",
+  "Source": "MockEpicorApi",
+  "BasePath": "_content/MockEpicorApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

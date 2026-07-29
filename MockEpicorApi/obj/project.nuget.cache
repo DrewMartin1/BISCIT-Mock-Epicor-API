@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wh6exP7OwzI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Drew\\BISCIT FULL Project\\BISCIT_Mock_Epicor_API\\MockEpicorApi\\MockEpicorApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Drew\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.4\\microsoft.aspnetcore.openapi.9.0.4.nupkg.sha512",
+    "C:\\Users\\Drew\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
